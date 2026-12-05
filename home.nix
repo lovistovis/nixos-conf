@@ -89,6 +89,7 @@ in {
             };
             formatting = {
               gofmt.enable = true;
+              google_java_format.enable = true;
             };
           };
         };
