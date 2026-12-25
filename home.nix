@@ -365,7 +365,6 @@ in {
     vesktop
     spotdl
     steam
-    tor-browser
     kdePackages.dolphin
     protonup-qt
     feh
